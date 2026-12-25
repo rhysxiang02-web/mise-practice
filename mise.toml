@@ -1,0 +1,8 @@
+[tools]
+node = "26.15.1"
+
+[tasks.report]
+run = "node report.mjs"
+
+[tasks.test]
+run = "node --test report.test.mjs"
